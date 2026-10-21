@@ -1,10 +1,6 @@
 # cs-learning
 to note down what i have learning during the process.
 
-## 🎯 Goal
-- Software Engineering Master
-- CCF-C Paper
-
 - ## Learning Progress
 
 ### Java
